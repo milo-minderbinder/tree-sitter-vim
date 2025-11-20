@@ -10375,6 +10375,10 @@
     "named": false
   },
   {
+    "type": "??",
+    "named": false
+  },
+  {
     "type": "@",
     "named": false
   },
@@ -10984,11 +10988,11 @@
   },
   {
     "type": "file",
-    "named": false
+    "named": true
   },
   {
     "type": "file",
-    "named": true
+    "named": false
   },
   {
     "type": "file_format",
@@ -11000,10 +11004,6 @@
   },
   {
     "type": "fileformat",
-    "named": false
-  },
-  {
-    "type": "filetype",
     "named": false
   },
   {

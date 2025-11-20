@@ -312,6 +312,9 @@
 (binary_operation
   "." @operator)
 
+(binary_operation
+  "??" @keyword.conditional.ternary)
+
 (lua_statement
   "=" @keyword)
 
